@@ -42,7 +42,7 @@ export function initVue(initData, components){
                 );
                 var data = await fetch(request).then((response) => response.json());
                 if(data.success){
-                    alert("User created, poke Dol to get it activvated, currently making this invite only because is publicly accessible and there's permissions behind logging in. Also, don't wreck my stuff.");
+                    alert("User created, poke Dolraith to get it activated, currently making this invite only because is publicly accessible and there's permissions behind logging in. Also, don't wreck my stuff.");
                 }else{
                     alert(data.message);
                 }
