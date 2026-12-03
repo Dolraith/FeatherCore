@@ -4,3 +4,6 @@
 [submodule "public/modules/Miko"]
 	path = public/modules/Miko
 	url = https://github.com/Dolraith/Miko.git
+[submodule "public/modules/FooSCalendar"]
+	path = public/modules/FooSCalendar
+	url = https://github.com/Dolraith/FooS-Calendar.git

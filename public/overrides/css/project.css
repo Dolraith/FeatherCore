@@ -17,3 +17,7 @@
         font-size: 13px;
     }
 }
+@media (min-width: 992px) {
+    #sideLeft { width: 14%; }
+    #sideLeft + #body { flex: 1 1 0; min-width: 0; }
+}
